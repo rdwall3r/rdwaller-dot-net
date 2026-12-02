@@ -681,7 +681,7 @@ tfoot {
   transform: scale(1.1);
 }
 
-/* High-contrast mode: give icons a fixed backing so they can't disappear into the system background */
+/* High-contrast mode gives icons a fixed backing so they can't disappear into the system background */
 @media (forced-colors: active) {
   .reading-list-link img,
   .social-links img,
