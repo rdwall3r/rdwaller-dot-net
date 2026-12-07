@@ -255,7 +255,7 @@ header {
   padding: 0.6rem 0;
 }
 
-@media (min-width: 800px) {
+@media (min-width: 67.5em) {
   header {
     flex-direction: row;
     gap: 2rem;
@@ -578,7 +578,7 @@ tfoot {
   line-height: 1.33;
 }
 
-@media (min-width: 800px) {
+@media (min-width: 67.5em) {
   #main-nav {
     display: flex;
     flex: 1;
@@ -623,7 +623,7 @@ tfoot {
   margin: 0;
 }
 
-@media (min-width: 800px) {
+@media (min-width: 67.5em) {
   #main-nav ul {
     align-items: flex-end;
     max-width: 20rem;
